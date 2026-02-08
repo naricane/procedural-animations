@@ -1,0 +1,207 @@
+[gd_scene load_steps=18 format=3 uid="uid://c6qd6u6jgr2h1"]
+
+[ext_resource type="Script" uid="uid://d3w3g3h5qr7pw" path="res://Scripts/Player.gd" id="1_5cjrv"]
+
+[sub_resource type="Environment" id="Environment_5cjrv"]
+background_mode = 3
+glow_enabled = true
+glow_intensity = 1.89
+glow_bloom = 0.04
+glow_blend_mode = 1
+
+[sub_resource type="Gradient" id="Gradient_45d1s"]
+offsets = PackedFloat32Array(0.094527364, 0.21890548, 0.5074627)
+colors = PackedColorArray(0.48178947, 0.48178947, 0.48178947, 1, 0.08756635, 0.43218753, 0.5207514, 0.52459013, 0, 0.13084394, 0.06906144, 0)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_y7y61"]
+noise_type = 2
+frequency = 0.0006
+fractal_octaves = 8
+fractal_lacunarity = 1.985
+fractal_gain = 2.26
+cellular_jitter = 0.8
+domain_warp_amplitude = 7.645
+domain_warp_frequency = 2.53
+domain_warp_fractal_type = 0
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_p70al"]
+width = 1280
+height = 720
+noise = SubResource("FastNoiseLite_y7y61")
+color_ramp = SubResource("Gradient_45d1s")
+seamless = true
+
+[sub_resource type="Gradient" id="Gradient_q2d71"]
+offsets = PackedFloat32Array(0, 0.29850745, 0.62189054, 0.8905473)
+colors = PackedColorArray(0.48178947, 0.48178947, 0.48178947, 1, 0.15156916, 0.49111474, 0.77279663, 0.52459013, 0.052031398, 0.21327993, 0.3067397, 0.66502655, 0, 0, 0, 0.80784315)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_uo7di"]
+noise_type = 2
+seed = 4
+frequency = 0.0119
+offset = Vector3(-345.45, 0, 0)
+fractal_octaves = 4
+fractal_lacunarity = 0.5
+fractal_gain = 1.365
+cellular_jitter = 0.8
+domain_warp_amplitude = 7.645
+domain_warp_frequency = 2.53
+domain_warp_fractal_type = 0
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_45d1s"]
+width = 1280
+height = 720
+noise = SubResource("FastNoiseLite_uo7di")
+color_ramp = SubResource("Gradient_q2d71")
+seamless = true
+seamless_blend_skirt = 0.137
+
+[sub_resource type="Gradient" id="Gradient_y7y61"]
+offsets = PackedFloat32Array(0, 0.2238806, 0.33830845)
+colors = PackedColorArray(0.48178947, 0.48178947, 0.48178947, 1, 0.10308004, 0.4405595, 0.46292454, 0.52459013, 0, 0, 0, 0)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_q2d71"]
+noise_type = 2
+seed = 4
+frequency = 0.0119
+offset = Vector3(-345.45, 0, 0)
+fractal_octaves = 2
+fractal_lacunarity = 0.5
+fractal_gain = 1.365
+cellular_jitter = 0.8
+domain_warp_amplitude = 7.645
+domain_warp_frequency = 2.53
+domain_warp_fractal_type = 0
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_uo7di"]
+width = 1280
+height = 720
+noise = SubResource("FastNoiseLite_q2d71")
+color_ramp = SubResource("Gradient_y7y61")
+seamless = true
+seamless_blend_skirt = 0.137
+
+[sub_resource type="Gradient" id="Gradient_j0p05"]
+offsets = PackedFloat32Array(0, 0.2238806, 0.33830845)
+colors = PackedColorArray(0.48178947, 0.48178947, 0.48178947, 1, 0.10308004, 0.4405595, 0.46292454, 0.52459013, 0, 0, 0, 0)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_5nsto"]
+noise_type = 2
+seed = 6
+frequency = 0.0119
+offset = Vector3(-345.45, 0, 0)
+fractal_octaves = 2
+fractal_lacunarity = 0.5
+fractal_gain = 1.365
+cellular_jitter = 0.8
+domain_warp_amplitude = 7.645
+domain_warp_frequency = 2.53
+domain_warp_fractal_type = 0
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_gjpho"]
+width = 1280
+height = 720
+noise = SubResource("FastNoiseLite_5nsto")
+color_ramp = SubResource("Gradient_j0p05")
+seamless = true
+seamless_blend_skirt = 0.137
+
+[sub_resource type="Gradient" id="Gradient_p70al"]
+offsets = PackedFloat32Array(0, 0.2885572, 1)
+colors = PackedColorArray(0.48178947, 0.48178947, 0.48178947, 1, 0.10308004, 0.4405595, 0.46292454, 0.52459013, 0, 0, 0, 0)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_45d1s"]
+noise_type = 2
+seed = 4
+frequency = 0.0119
+offset = Vector3(-345.45, 0, 0)
+fractal_octaves = 2
+fractal_lacunarity = 0.5
+fractal_gain = 1.365
+cellular_jitter = 0.8
+domain_warp_amplitude = 7.645
+domain_warp_frequency = 2.53
+domain_warp_fractal_type = 0
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_y7y61"]
+width = 1280
+height = 720
+noise = SubResource("FastNoiseLite_45d1s")
+color_ramp = SubResource("Gradient_p70al")
+seamless = true
+seamless_blend_skirt = 0.137
+
+[node name="Node2D" type="Node2D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_5cjrv")
+
+[node name="Backgrounds" type="Node2D" parent="."]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="Backgrounds"]
+layer = -2
+
+[node name="ColorRect" type="ColorRect" parent="Backgrounds/CanvasLayer"]
+offset_right = 1280.0
+offset_bottom = 720.0
+color = Color(1.6364455e-06, 0.39011568, 0.49683684, 1)
+metadata/_edit_lock_ = true
+
+[node name="Background" type="Parallax2D" parent="Backgrounds"]
+scroll_scale = Vector2(0.3, 0.3)
+repeat_size = Vector2(1280, 720)
+autoscroll = Vector2(15, 5)
+metadata/_edit_lock_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="Backgrounds/Background"]
+position = Vector2(640, 360)
+texture = SubResource("NoiseTexture2D_p70al")
+metadata/_edit_lock_ = true
+
+[node name="Background2" type="Parallax2D" parent="Backgrounds"]
+scroll_scale = Vector2(0.2, 0.2)
+repeat_size = Vector2(1280, 720)
+metadata/_edit_lock_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="Backgrounds/Background2"]
+position = Vector2(640, 360)
+texture = SubResource("NoiseTexture2D_45d1s")
+metadata/_edit_lock_ = true
+
+[node name="Background3" type="Parallax2D" parent="Backgrounds"]
+scroll_scale = Vector2(0.45, 0.45)
+repeat_size = Vector2(1280, 720)
+metadata/_edit_lock_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="Backgrounds/Background3"]
+position = Vector2(640, 360)
+texture = SubResource("NoiseTexture2D_uo7di")
+metadata/_edit_lock_ = true
+
+[node name="Background4" type="Parallax2D" parent="Backgrounds"]
+scroll_scale = Vector2(0.6, 0.6)
+repeat_size = Vector2(1280, 720)
+metadata/_edit_lock_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="Backgrounds/Background4"]
+position = Vector2(640, 360)
+texture = SubResource("NoiseTexture2D_gjpho")
+metadata/_edit_lock_ = true
+
+[node name="Background5" type="Parallax2D" parent="Backgrounds"]
+scroll_scale = Vector2(0.9, 0.9)
+repeat_size = Vector2(1280, 720)
+metadata/_edit_lock_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="Backgrounds/Background5"]
+position = Vector2(640, 360)
+texture = SubResource("NoiseTexture2D_y7y61")
+metadata/_edit_lock_ = true
+
+[node name="Player" type="Node2D" parent="."]
+script = ExtResource("1_5cjrv")
+
+[node name="FollowHead" type="Node2D" parent="Player"]
+
+[node name="Camera2D" type="Camera2D" parent="Player/FollowHead"]
+process_callback = 0

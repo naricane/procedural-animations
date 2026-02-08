@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://cf0wvaxdqo8wp"]
+
+[sub_resource type="Curve" id="Curve_5nsto"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.51488096, 1), 0.0, 0.0, 0, 0, Vector2(0.82142854, 0.6393151), -1.0548453, -1.0548453, 0, 0, Vector2(1, 0.3553719), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="Gradient" id="Gradient_gjpho"]
+offsets = PackedFloat32Array(0.006993007, 0.5874126)
+colors = PackedColorArray(1, 1, 1, 1, 0.23403797, 0.6932778, 0, 1)
+
+[node name="Limb" type="Line2D"]
+width = 12.0
+width_curve = SubResource("Curve_5nsto")
+gradient = SubResource("Gradient_gjpho")
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2

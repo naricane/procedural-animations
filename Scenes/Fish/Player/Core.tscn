@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://k2hdxvxhkaw2"]
+
+[sub_resource type="Curve" id="Curve_5cjrv"]
+_data = [Vector2(0, 0.7303371), 0.0, 0.08868123, 0, 0, Vector2(0.28510636, 1), 0.0, 0.0, 0, 0, Vector2(0.63580245, 0.79963005), -0.74262625, -0.74262625, 0, 0, Vector2(0.84259254, 0.4149198), -0.6182845, -0.6182845, 0, 0, Vector2(1, 0.31874222), -0.68913877, 0.0, 0, 0]
+point_count = 5
+
+[sub_resource type="Gradient" id="Gradient_5cjrv"]
+offsets = PackedFloat32Array(0, 0.86013985)
+colors = PackedColorArray(0.23417202, 0.80922157, 0.35811654, 1, 0.6209159, 0.76813996, 0.05182095, 1)
+
+[node name="Core" type="Line2D"]
+width = 30.19
+width_curve = SubResource("Curve_5cjrv")
+gradient = SubResource("Gradient_5cjrv")
+texture_mode = 2
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
